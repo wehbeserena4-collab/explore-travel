@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EXPLORE.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>EXPLORE.</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#plan">Plan Your Trip</a>
+            <a href="#quiz">Quiz</a>
+            <a href="#bucket-list">Bucket list</a>
+            <a href="#packing">Packing</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- HOME PAGE -->
+
+    <section class="hero" id="home">
+
+        <div class="background-images">
+
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1600"
+            class="slide slide1" alt="Maldives">
+
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1600"
+            class="slide slide2" alt="Italy">
+
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1600"
+            class="slide slide3" alt="Bali">
+
+        </div>
+
+        <div class="hero-content">
+            <p class="small-title">DISCOVER THE WORLD</p>
+            <h2>THE WORLD IS YOURS TO EXPLORE.</h2>
+            <p>Find your next destination. Create unforgettable memories.</p>
+            <a href="#destinations">Explore Destinations</a>
+        </div>
+
+    </section>
+
+    <!-- POPULAR DESTINATIONS -->
+
+    <section id="destinations">
+
+        <p class="small-title">GET INSPIRED</p>
+        <h2>Popular Destinations</h2>
+        <p class="description">Start discovering some of our favorite places.</p>
+
+        <div class="places">
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1747297207357-e3d65957131e?auto=format&fit=crop&fm=jpg&q=85&w=900" alt="Monaco">
+                <div class="place-info">
+                    <h3>Monaco</h3>
+                    <p>Luxury, sunshine and beautiful views.</p>
+                    <a href="https://www.visitmonaco.com/">Discover More →</a>
+                </div>
+            </div>
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Paris">
+                <div class="place-info">
+                    <h3>Paris, France</h3>
+                    <p>Romantic streets and unforgettable sights.</p>
+                    <a href="https://parisjetaime.com/eng/">Discover More →</a>
+                </div>
+            </div>
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600" alt="Italy">
+                <div class="place-info">
+                    <h3>Italy</h3>
+                    <p>Beautiful coastlines, food and culture.</p>
+                    <a href="https://www.italia.it/en">Discover More →</a>
+                </div>
+            </div>
+
+            <div class="place">
+                <img src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?w=600" alt="Spain">
+                <div class="place-info">
+                    <h3>Spain</h3>
+                    <p>Colorful cities and sunny adventures.</p>
+                    <a href="https://www.spain.info/en/">Discover More →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ALL 40 DESTINATIONS -->
+
+    <section id="all-destinations">
+
+        <p class="small-title">EXPLORE THE WORLD</p>
+        <h2>Discover 40 Destinations</h2>
+        <p class="description">Find the perfect place for your next adventure.</p>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search for a destination..."
+            oninput="searchDestinations()"
+        >
+
+        <!-- EUROPE: 15 -->
+
+        <div class="continent">
+
+            <h3>Europe</h3>
+
+            <div class="destination-grid">
+
+                <div class="destination-card">🇫🇷 France</div>
+                <div class="destination-card">🇲🇨 Monaco</div>
+                <div class="destination-card">🇮🇹 Italy</div>
+                <div class="destination-card">🇪🇸 Spain</div>
+                <div class="destination-card">🇬🇷 Greece</div>
+                <div class="destination-card">🇨🇭 Switzerland</div>
+                <div class="destination-card">🇬🇧 United Kingdom</div>
+                <div class="destination-card">🇳🇱 Netherlands</div>
+                <div class="destination-card">🇵🇹 Portugal</div>
+                <div class="destination-card">🇭🇷 Croatia</div>
+                <div class="destination-card">🇦🇹 Austria</div>
+                <div class="destination-card">🇨🇿 Czech Republic</div>
+                <div class="destination-card">🇮🇸 Iceland</div>
+                <div class="destination-card">🇩🇪 Germany</div>
+                <div class="destination-card">🇸🇪 Sweden</div>
+
+            </div>
+
+        </div>
+
+        <!-- ASIA: 10 -->
+
+        <div class="continent">
+
+            <h3>Asia</h3>
+
+            <div class="destination-grid">
+
+                <a href="destination.html?country=Lebanon" class="destination-card">
+    🇱🇧 Lebanon
+</a>
+                <div class="destination-card">🇯🇵 Japan</div>
+                <div class="destination-card">🇮🇩 Indonesia</div>
+                <div class="destination-card">🇲🇻 Maldives</div>
+                <div class="destination-card">🇦🇪 United Arab Emirates</div>
+                <div class="destination-card">🇹🇷 Turkey</div>
+                <div class="destination-card">🇰🇷 South Korea</div>
+                <div class="destination-card">🇹🇭 Thailand</div>
+                <div class="destination-card">🇸🇬 Singapore</div>
+                <div class="destination-card">🇻🇳 Vietnam</div>
+
+            </div>
+
+        </div>
+
+        <!-- AMERICAS: 8 -->
+
+        <div class="continent">
+
+            <h3>Americas</h3>
+
+            <div class="destination-grid">
+
+                <div class="destination-card">🇺🇸 United States</div>
+                <div class="destination-card">🇧🇷 Brazil</div>
+                <div class="destination-card">🇲🇽 Mexico</div>
+                <div class="destination-card">🇨🇦 Canada</div>
+                <div class="destination-card">🇦🇷 Argentina</div>
+                <div class="destination-card">🇵🇪 Peru</div>
+                <div class="destination-card">🇩🇴 Dominican Republic</div>
+                <div class="destination-card">🇨🇴 Colombia</div>
+
+            </div>
+
+        </div>
+
+        <!-- AFRICA: 5 -->
+
+        <div class="continent">
+
+            <h3>Africa</h3>
+
+            <div class="destination-grid">
+
+                <div class="destination-card">🇲🇦 Morocco</div>
+                <div class="destination-card">🇪🇬 Egypt</div>
+                <div class="destination-card">🇿🇦 South Africa</div>
+                <div class="destination-card">🇹🇿 Tanzania</div>
+                <div class="destination-card">🇸🇨 Seychelles</div>
+
+            </div>
+
+        </div>
+
+        <!-- OCEANIA: 2 -->
+
+        <div class="continent">
+
+            <h3>Oceania</h3>
+
+            <div class="destination-grid">
+
+                <div class="destination-card">🇦🇺 Australia</div>
+                <div class="destination-card">🇳🇿 New Zealand</div>
+
+            </div>
+
+        </div>
+
+        <p id="no-results">No destination found.</p>
+
+    </section>
+
+    <!-- PLAN YOUR TRIP -->
+
+    <section id="plan" class="reveal">
+
+        <p class="small-title">YOUR NEXT ADVENTURE</p>
+        <h2>Plan Your Dream Trip</h2>
+
+        <p class="description">
+            Tell us what you love and discover your next destination.
+        </p>
+
+        <div class="trip-form">
+
+            <label>Where do you want to go?</label>
+
+            <select id="destination">
+
+                <option value="Anywhere">Anywhere</option>
+
+                <optgroup label="Europe">
+                    <option>France</option>
+                    <option>Monaco</option>
+                    <option>Italy</option>
+                    <option>Spain</option>
+                    <option>Greece</option>
+                    <option>Switzerland</option>
+                    <option>United Kingdom</option>
+                    <option>Netherlands</option>
+                    <option>Portugal</option>
+                    <option>Croatia</option>
+                    <option>Austria</option>
+                    <option>Czech Republic</option>
+                    <option>Iceland</option>
+                    <option>Germany</option>
+                    <option>Sweden</option>
+                </optgroup>
+
+                <optgroup label="Asia">
+                    <option>Lebanon</option>
+                    <option>Japan</option>
+                    <option>Indonesia</option>
+                    <option>Maldives</option>
+                    <option>United Arab Emirates</option>
+                    <option>Turkey</option>
+                    <option>South Korea</option>
+                    <option>Thailand</option>
+                    <option>Singapore</option>
+                    <option>Vietnam</option>
+                </optgroup>
+
+                <optgroup label="Americas">
+                    <option>United States</option>
+                    <option>Brazil</option>
+                    <option>Mexico</option>
+                    <option>Canada</option>
+                    <option>Argentina</option>
+                    <option>Peru</option>
+                    <option>Dominican Republic</option>
+                    <option>Colombia</option>
+                </optgroup>
+
+                <optgroup label="Africa">
+                    <option>Morocco</option>
+                    <option>Egypt</option>
+                    <option>South Africa</option>
+                    <option>Tanzania</option>
+                    <option>Seychelles</option>
+                </optgroup>
+
+                <optgroup label="Oceania">
+                    <option>Australia</option>
+                    <option>New Zealand</option>
+                </optgroup>
+
+            </select>
+
+            <label>What is your budget?</label>
+
+            <select id="budget">
+                <option value="Low">Low budget</option>
+                <option value="Medium">Medium budget</option>
+                <option value="Luxury">Luxury</option>
+            </select>
+
+            <label>What is your travel style?</label>
+
+            <select id="style">
+                <option value="Relaxation">Relaxation</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Culture">Culture</option>
+            </select>
+
+            <label>How many days?</label>
+
+            <select id="days">
+                <option value="3 days">3 days</option>
+                <option value="5 days">5 days</option>
+                <option value="7 days">7 days</option>
+                <option value="10 days">10 days</option>
+            </select>
+
+            <button onclick="planTrip()">DISCOVER MY TRIP</button>
+
+            <div id="result"></div>
+
+        </div>
+
+    </section>
+<section id="quiz">
+
+    <p class="small-title">FIND YOUR NEXT ADVENTURE</p>
+
+    <h2>Where Should You Travel Next?</h2>
+
+    <p class="description">
+        Answer a few questions and discover the destination that matches you!
+    </p>
+
+    <div class="quiz-box">
+
+     <h3>1.What sounds like your perfect holiday? </h3>   
+     <button onclick="selectAnswer(this)">Relaxing by the beach</button>
+
+<button onclick="selectAnswer(this)">Exploring nature</button>
+
+<button onclick="selectAnswer(this)">Discovering big cities</button>
+
+<button onclick="selectAnswer(this)">Exploring history and culture</button>
+
+    </div>
+    <div class="quiz-box">
+
+    <h3>2. What is your ideal destination weather?</h3>
+
+    <button onclick="selectAnswer(this)">Sunny and hot</button>
+
+    <button onclick="selectAnswer(this)">Cool and snowy</button>
+
+    <button onclick="selectAnswer(this)">Warm and tropical</button>
+
+    <button onclick="selectAnswer(this)">Mild and pleasant</button>
+    </div>
+    <div class="quiz-box">
+        <h3>3. Who would you travel with?</h3>
+
+    <button onclick="selectAnswer(this)">Family</button>
+
+    <button onclick="selectAnswer(this)">Friends</button>
+
+    <button onclick="selectAnswer(this)">Solo</button>
+
+    <button onclick="selectAnswer(this)">My partner</button>
+
+</div>
+
+<div class="quiz-box">
+
+    <h3>4. What is most important to you when travelling?</h3>
+
+    <button onclick="selectAnswer(this)">Beautiful beaches</button>
+
+    <button onclick="selectAnswer(this)">Amazing landscapes</button>
+
+    <button onclick="selectAnswer(this)">Shopping and entertainment</button>
+
+    <button onclick="selectAnswer(this)">History and architecture</button>
+
+</div>
+<div class="quiz-box">
+
+    <h3>5. What is your travel budget?</h3>
+
+    <button onclick="selectAnswer(this)">Budget-friendly</button>
+
+    <button onclick="selectAnswer(this)">Moderate</button>
+
+    <button onclick="selectAnswer(this)">Luxury</button>
+
+</div>
+<button onclick="calculateQuiz()">FIND MY DESTINATION</button>
+
+<div id="quiz-result"></div>
+
+</section>
+<!-- TRAVEL BUCKET LIST -->
+
+<section id="bucket-list">
+    <p class="small-title">DREAM IT. PLAN IT. VISIT IT.</p>
+    <h2>Your Travel Bucket List</h2>
+
+    <p class="description">
+        Save the destinations you dream of exploring.
+    </p>
+
+    <div class="bucket-input">
+        <select id="bucket-destination">
+            <option value="">Choose a destination</option>
+    <option>France</option>
+    <option>Monaco</option>
+    <option>Italy</option>
+    <option>Spain</option>
+    <option>Greece</option>
+    <option>Switzerland</option>
+    <option>United Kingdom</option>
+    <option>Netherlands</option>
+    <option>Portugal</option>
+    <option>Croatia</option>
+    <option>Austria</option>
+    <option>Czech Republic</option>
+    <option>Iceland</option>
+    <option>Germany</option>
+    <option>Sweden</option>
+
+    <option>Lebanon</option>
+    <option>Japan</option>
+    <option>Indonesia</option>
+    <option>Maldives</option>
+    <option>United Arab Emirates</option>
+    <option>Turkey</option>
+    <option>South Korea</option>
+    <option>Thailand</option>
+    <option>Singapore</option>
+    <option>Vietnam</option>
+
+    <option>United States</option>
+    <option>Brazil</option>
+    <option>Mexico</option>
+    <option>Canada</option>
+    <option>Argentina</option>
+    <option>Peru</option>
+    <option>Dominican Republic</option>
+    <option>Colombia</option>
+
+    <option>Morocco</option>
+    <option>Egypt</option>
+    <option>South Africa</option>
+    <option>Tanzania</option>
+    <option>Seychelles</option>
+
+    <option>Australia</option>
+    <option>New Zealand</option>
+        </select>
+
+        <button onclick="addToBucketList()">
+            ADD TO MY LIST
+        </button>
+    </div>
+
+    <div id="bucket-items"></div>
+</section>
+<!-- PACKING CHECKLIST -->
+
+<section id="packing">
+    <p class="small-title">BEFORE YOU GO</p>
+    <h2>Your Packing Checklist</h2>
+
+    <p class="description">
+        Get everything ready for your next adventure.
+    </p>
+
+    <div class="packing-container">
+
+        <div class="packing-category">
+            <h3>Travel Essentials</h3>
+
+            <label><input type="checkbox"> Passport</label>
+            <label><input type="checkbox"> ID Card</label>
+            <label><input type="checkbox"> Travel Tickets</label>
+            <label><input type="checkbox"> Wallet</label>
+            <label><input type="checkbox"> Travel Insurance</label>
+        </div>
+
+        <div class="packing-category">
+            <h3>Clothing</h3>
+
+            <label><input type="checkbox"> T-shirts</label>
+            <label><input type="checkbox"> Pants</label>
+            <label><input type="checkbox"> Shoes</label>
+            <label><input type="checkbox"> Pajamas</label>
+            <label><input type="checkbox"> Swimwear</label>
+        </div>
+
+        <div class="packing-category">
+            <h3>Beauty & Care</h3>
+
+            <label><input type="checkbox"> Toothbrush</label>
+            <label><input type="checkbox"> Skincare</label>
+            <label><input type="checkbox"> Shampoo</label>
+            <label><input type="checkbox"> Sunscreen</label>
+            <label><input type="checkbox"> Hairbrush</label>
+        </div>
+
+        <div class="packing-category">
+            <h3>Electronics</h3>
+
+            <label><input type="checkbox"> Phone</label>
+            <label><input type="checkbox"> Charger</label>
+            <label><input type="checkbox"> Headphones</label>
+            <label><input type="checkbox"> Power Bank</label>
+            <label><input type="checkbox"> Camera</label>
+        </div>
+
+    </div>
+</section>
+    <!-- FOOTER -->
+
+    <footer id="about">
+
+        <h2>EXPLORE.</h2>
+        <p>Your next adventure starts here.</p>
+        <p>Discover. Travel. Experience.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
